@@ -19,7 +19,7 @@ ignore = ["node_modules/"]
 generate_rss = true
 website_title = "Tobias Scheckel"
 website_descr = "Personal Website of Tobias Scheckel"
-website_url   = "https://tscheckel.github.io/"
+website_url   = "https://scheckel.xyz/"
 +++
 
 <!--
